@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Varrahan Uthayan
 
-I'm a **Physical Design Engineer** at Hitachi Rail.
-
 Feel free to explore my repositories to see the projects I’m passionate about and actively working on.  
 I’m always open to connecting and collaborating, so don’t hesitate to reach out on social media!
 
