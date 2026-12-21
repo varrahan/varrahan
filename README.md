@@ -1,10 +1,9 @@
 # 👋 Hi, I'm Varrahan Uthayan
 
 Feel free to explore my repositories to see the projects I’m passionate about and actively working on.  
-I’m always open to connecting and collaborating, so don’t hesitate to reach out on social media!
+I’m always open to connecting and collaborating, so don’t hesitate to reach out on LinkedIn!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varrahan/)
-[![Gmail](https://img.shields.io/badge/Gmail-varrahan@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:varrahan@gmail.com)
 
 ---
 
